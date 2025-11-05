@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pandas
+yfinance
+pydantic
+python-dotenv
+sqlalchemy
+streamlit
+requests
