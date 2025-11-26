@@ -1,0 +1,3 @@
+House rent: 19000
+house1 rent: 16000
+house3 rent: 14000

@@ -1,0 +1,19 @@
+2025-01-03 12:40:10 INFO  [System] Server started successfully.
+2025-01-03 12:41:22 INFO  [DB] Connection established.
+2025-01-03 12:41:25 WARN  [Cache] High memory usage detected.
+2025-01-03 12:43:12 ERROR [Auth] Invalid token for user: 1287
+2025-01-03 12:43:13 INFO  [DB] Query executed in 12ms.
+2025-01-03 12:43:14 ERROR [Payment] Failed payment: order=99231 code=403
+2025-01-03 12:43:15 ERROR [Payment] Failed payment: order=99232 code=402
+2025-01-03 12:45:01 INFO  [User] User 1287 logged out.
+2025-01-03 12:45:22 ERROR [Auth] Invalid token for user: 1287
+2025-01-03 12:46:03 WARN  [Security] Suspicious request detected.
+2025-01-03 12:46:30 ERROR [Auth] Invalid token for user: 5012
+2025-01-03 12:47:01 INFO  [Payment] Payment verified for order=99233
+2025-01-03 12:48:52 ERROR [Payment] Failed payment: order=99233 code=504
+2025-01-03 12:49:12 INFO  [DB] Connection closed.
+2025-01-03 12:50:01 ERROR [Email] SMTP failure for address: billing@example.com
+2025-01-03 12:51:33 ERROR [Auth] Invalid token for user: 1287
+2025-01-03 12:52:10 INFO  [System] Cleanup completed.
+2025-01-03 12:53:05 ERROR [Payment] Failed payment: order=99234 code=500
+2025-01-03 12:55:33 INFO  [User] User 5012 logged out.

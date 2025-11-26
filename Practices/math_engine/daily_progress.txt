@@ -1,0 +1,23 @@
+=== Day 1 ===
+Timestamp: 2025-11-24 22:05:40
+* designed simple math engine
+* created src directory structure 
+* Learned logging basics and implemented it
+* understood editable package installs 
+* learn pytest module and implemented simple tests
+
+=== Day 2 ===
+Timestamp: 2025-11-24 22:07:16
+* Input validation enforced 
+* CLI for users are inrtoduced 
+* extended tests for input validations
+
+=== Day 3 ===
+Timestamp: 2025-11-26 23:40:05
+* Learned deep OOP fundamentals: state, behavior, object lifetime
+* Built a fully stateful Calculator class
+* Implemented add, sub, mul, div with precision, history, last_answer
+* Wrote and passed a complete pytest suite
+* Understood module vs class vs object difference
+* Performed manual testing & confirmed state consistency
+

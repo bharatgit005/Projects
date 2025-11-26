@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+src/math_engine/__init__.py
+src/math_engine/cli.py
+src/math_engine/operations.py
+src/math_engine.egg-info/PKG-INFO
+src/math_engine.egg-info/SOURCES.txt
+src/math_engine.egg-info/dependency_links.txt
+src/math_engine.egg-info/entry_points.txt
+src/math_engine.egg-info/top_level.txt
+src/math_engine/calculator/__init__.py
+src/math_engine/calculator/calculator.py
+src/math_engine/calculator/man_testing.py
+src/math_engine/file_indexer/file_info.py
+src/math_engine/file_indexer/indexer.py
+tests/test_calculator.py
+tests/test_operations.py
